@@ -13,8 +13,8 @@
 
 # 🌐 Connect With Me
 
-- LinkedIn: https://linkedin.com/in/YOUR_LINK
-- Email: yourmail@gmail.com
+- LinkedIn: (https://www.linkedin.com/in/tharun-adhithya-s-k-518941211/)
+- Email: tharunadhi33@gmail.com
 
 ---
 
