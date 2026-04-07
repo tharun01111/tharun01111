@@ -13,7 +13,7 @@
 
 # 🌐 Connect With Me
 
-- LinkedIn: (https://www.linkedin.com/in/tharun-adhithya-s-k-518941211/)
+- LinkedIn: https://www.linkedin.com/in/tharun-adhithya-s-k-518941211/
 - Email: tharunadhi33@gmail.com
 
 ---
@@ -49,6 +49,15 @@
 ![GitHub](https://img.shields.io/badge/GITHUB-black?style=for-the-badge&logo=github)
 ![Postman](https://img.shields.io/badge/Postman-orange?style=for-the-badge&logo=postman)
 ![Figma](https://img.shields.io/badge/Figma-purple?style=for-the-badge&logo=figma)
+
+---
+
+### 💡 About Me
+
+- 🌱 Currently learning **Full Stack Development**
+- ☁️ Certified in **AWS Educate – Introduction to Cloud 101**
+- 💻 Interested in **Web Development, Cloud & Problem Solving**
+- 🎯 Goal: Crack **Top Product Based Companies**
 
 ---
 
