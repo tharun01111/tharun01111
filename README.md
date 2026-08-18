@@ -26,7 +26,7 @@ Currently building full-stack projects and preparing to break into top product-b
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=java,js,python,c,cpp" />
+<img src="https://skillicons.dev/icons?i=java,js,ts,python,c,cpp" />
 
 **Web Technologies**
 
@@ -34,7 +34,7 @@ Currently building full-stack projects and preparing to break into top product-b
 
 **Databases**
 
-<img src="https://skillicons.dev/icons?i=mysql,mongodb" />
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb" />
 
 **Tools**
 
@@ -54,9 +54,3 @@ Currently building full-stack projects and preparing to break into top product-b
 </div>
 
 <br>
-
-<div align="center">
-
-![Profile Views](https://komarev.com/ghpvc/?username=tharun01111&style=flat-square&color=blueviolet)
-
-</div>
