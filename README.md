@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Tharun 👋
+# Hi, I'm Tharun 
 
 ### Aspiring Software Engineer · MERN Stack Developer
 
