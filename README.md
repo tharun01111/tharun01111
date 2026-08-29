@@ -15,10 +15,10 @@ Currently building full-stack projects and preparing to break into top product-b
 
 ## About Me
 
-- 🌱 Currently learning **Full Stack Development**
-- ☁️ Certified in **AWS Educate — Introduction to Cloud 101**
-- 💻 Interested in **Web Development, Cloud, and Problem Solving**
-- 🎯 Goal: Crack **top product-based companies**
+-  Currently learning **Full Stack Development**
+-  Certified in **AWS Educate — Introduction to Cloud 101**
+-  Interested in **Web Development, Cloud, and Problem Solving**
+-  Goal: Crack **top product-based companies**
 
 <br>
 
